@@ -1,0 +1,23 @@
+[project]
+name = "beforehand"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shahid J", email = "mjshahid48@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "boto3>=1.43.83",
+    "pydantic>=2.13.5",
+    "pypdf>=6.16.2",
+    "strands-agents>=1.54.0",
+    "strands-agents-tools>=0.8.7",
+]
+
+[project.scripts]
+beforehand = "beforehand:main"
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"
