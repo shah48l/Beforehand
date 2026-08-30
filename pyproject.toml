@@ -11,12 +11,13 @@ dependencies = [
     "boto3>=1.43.83",
     "pydantic>=2.13.5",
     "pypdf>=6.16.2",
-    "strands-agents>=1.54.0",
+    "strands-agents[litellm]>=1.54.0",
     "strands-agents-tools>=0.8.7",
 ]
 
 [project.scripts]
 beforehand = "beforehand:main"
+bh = "beforehand.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.12.7,<0.13.0"]
